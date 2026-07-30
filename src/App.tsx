@@ -46,8 +46,10 @@ export default function App() {
       {/* ── Fixed cinematic background — a true document-level layer, never inside the
           scrolling container, so it can never be scrolled past or stop compositing ── */}
       <div className="fixed inset-0 -z-10">
+        {/* Mobile crops hard (a tall viewport shows only ~26% of this 16:9 source), so the
+            crop window is shifted right to frame both characters. Desktop is unchanged. */}
         <video
-          className="h-full w-full object-cover"
+          className="h-full w-full object-cover object-[75%_50%] md:object-center"
           src={VIDEO_URL}
           autoPlay
           muted
@@ -61,9 +63,9 @@ export default function App() {
       {/* ── Scrollable content — everything scrolls inside this layer, over the fixed video ── */}
       <div className="relative h-full w-full overflow-y-auto scroll-smooth">
         {/* ══════════════════════════ Hero Section ══════════════════════════ */}
-        <section className="relative flex min-h-screen w-full flex-col">
+        <section class="relative flex min-h- w-full flex-col justify-start">
           {/* ── Navbar ── */}
-          <header className="relative z-30 flex shrink-0 items-center justify-between px-6 py-5 sm:px-10 lg:px-16 lg:py-7">
+          <header className="relative z-30 flex shrink-0 items-center justify-between px-6 py-3 sm:px-10 lg:px-16 lg:py-7">
             <a
               href="#"
               className="font-podium text-2xl font-bold uppercase tracking-wider text-white sm:text-3xl"
@@ -170,7 +172,7 @@ export default function App() {
 
           {/* ── Hero content ── */}
           <section className="relative z-20 flex flex-1 px-6 sm:px-10 lg:px-16">
-            <div className="my-auto w-full py-4">
+            <div className="w-full pt-6 pb-2">
               {/* Tagline */}
               <div className="mb-6 flex animate-fade-up items-center gap-3 lg:mb-8">
                 <Clapperboard className="h-4 w-4 text-white/70" />
@@ -180,7 +182,7 @@ export default function App() {
               </div>
 
               {/* Heading */}
-              <h1 className="animate-fade-up-delay-1 font-podium text-[clamp(2.8rem,8vw,7rem)] uppercase leading-[0.82] tracking-tight text-white">
+              <h1 className="animate-fade-up-delay-1 font-podium text-[clamp(2.4rem,7.2vw,3.5rem)] uppercase leading-[0.95] tracking-tight text-white md:text-[clamp(2.8rem,8vw,7rem)] md:leading-[0.82]">
                 <span className="block">AI Videos.</span>
                 <span className="block">Stunning.</span>
                 <span className="block">Instant.</span>
@@ -194,7 +196,7 @@ export default function App() {
               </p>
 
               {/* CTA row */}
-              <div className="mt-8 flex animate-fade-up-delay-3 flex-wrap items-center gap-4 sm:gap-6 lg:mt-10">
+              <div className="mt-5 flex animate-fade-up-delay-3 flex-wrap items-center gap-4 sm:gap-6 lg:mt-10">
                 <a
                   href={ORDER_WHATSAPP_URL}
                   target="_blank"

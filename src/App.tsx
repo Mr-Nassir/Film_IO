@@ -63,7 +63,7 @@ export default function App() {
       {/* ── Scrollable content — everything scrolls inside this layer, over the fixed video ── */}
       <div className="relative h-full w-full overflow-y-auto scroll-smooth">
         {/* ══════════════════════════ Hero Section ══════════════════════════ */}
-        <section class="relative flex min-h- w-full flex-col justify-start">
+        <section className="relative flex min-h- w-full flex-col justify-start">
           {/* ── Navbar ── */}
           <header className="relative z-30 flex shrink-0 items-center justify-between px-6 py-3 sm:px-10 lg:px-16 lg:py-7">
             <a

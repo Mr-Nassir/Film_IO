@@ -115,7 +115,9 @@ export function PortfolioModal({
 
         {/* Player area */}
         <div className="flex min-w-0 flex-col border-white/10 bg-black lg:flex-[7] lg:border-r">
-          <div className="relative flex flex-1 items-center justify-center bg-black p-3 sm:p-6">
+          {/* Below lg the video is pinned at the top of the modal: shrink-0 stops flex from
+              squeezing it when the description or playlist is long. */}
+          <div className="relative flex flex-1 items-center justify-center bg-black p-3 max-lg:shrink-0 sm:p-6">
             {!useIframeFallback ? (
               <video
                 ref={videoRef}
@@ -123,7 +125,7 @@ export function PortfolioModal({
                 src={driveStreamUrl(activeVideo.id)}
                 autoPlay
                 playsInline
-                className="max-h-[42vh] w-full rounded-lg object-contain lg:max-h-[58vh]"
+                className="max-h-[42vh] w-full rounded-lg object-contain max-lg:aspect-video lg:max-h-[58vh]"
                 onTimeUpdate={(e) => setCurrentTime(e.currentTarget.currentTime)}
                 onLoadedMetadata={(e) => setDuration(e.currentTarget.duration)}
                 onError={() => setUseIframeFallback(true)}
@@ -178,14 +180,16 @@ export function PortfolioModal({
             )}
           </div>
 
-          <div className="px-5 pb-5 sm:px-8 sm:pb-8">
+          <div className="px-5 pb-5 max-lg:min-h-0 max-lg:max-h-[20vh] max-lg:overflow-y-auto sm:px-8 sm:pb-8">
             <h3 className="font-podium text-xl uppercase text-white sm:text-2xl">{activeVideo.title}</h3>
             <p className="mt-1.5 font-inter text-sm leading-relaxed text-white/60">{activeVideo.desc}</p>
           </div>
         </div>
 
         {/* Playlist sidebar */}
-        <div className="flex min-h-0 flex-col p-5 sm:p-6 lg:flex-[3]">
+        {/* min-h floor stops the playlist collapsing under its own heading on short
+            (landscape phone) viewports, where it used to be squeezed to zero height. */}
+        <div className="flex min-h-0 flex-col p-5 max-lg:min-h-36 max-lg:grow sm:p-6 lg:flex-[3]">
           <h3 className="shrink-0 border-b border-white/10 pb-3 font-inter text-sm font-semibold uppercase tracking-wide text-white">
             {playlist.name}
           </h3>

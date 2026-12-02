@@ -5,7 +5,7 @@ export type PlaylistVideo = {
   duration: string
 }
 
-export type PortfolioCategory = 'promo' | 'short-films' | 'cta' | 'memoirs'
+export type PortfolioCategory = 'promo' | 'short-films' | 'cta' | 'memoirs' | 'motion' | 'youtube'
 
 export const PLAYLISTS: Record<
   PortfolioCategory,
@@ -236,6 +236,90 @@ export const PLAYLISTS: Record<
         title: 'A Life of Service',
         desc: 'A biographical journey from schoolboy to soldier, capturing family, love and the moments that shaped one life.',
         duration: '1:46',
+      },
+    ],
+  },
+  motion: {
+    name: 'Motion Graphics Playlist',
+    typeLabel: 'Motion Graphics',
+    videos: [
+      {
+        id: '1Vw1uViOp4lx2pAMU1alwhWbSPRtfLfZD',
+        title: 'Motion Designer Showreel',
+        desc: 'Smooth UI animation, app screens and kinetic captions in a fast-paced, multilingual motion design reel.',
+        duration: '0:31',
+      },
+      {
+        id: '16HE-BeAbJ6Ap1bG9249obZLnj4uAFBhr',
+        title: 'AI Vibe Coding Promo',
+        desc: 'Animated dashboards, web app mockups and bold callouts promoting AI-powered web app development.',
+        duration: '0:34',
+      },
+      {
+        id: '1HE_qCVKVZQdzOlkQTmjorHfVlqyd4os4',
+        title: 'GlucoCheck Gold — Product Ad (16:9)',
+        desc: 'A clean, premium product spot for a blood glucose meter with animated stats and on-screen typography.',
+        duration: '0:19',
+      },
+      {
+        id: '1ckTEocNbFCeujQ7PHNzWJ5Bf4ANAolDR',
+        title: 'GlucoCheck Gold — Product Ad (9:16)',
+        desc: 'The vertical cut of the GlucoCheck Gold spot, built for Reels, TikTok and Shorts.',
+        duration: '0:19',
+      },
+      {
+        id: '1O6PcDHeDFkBQwuiD6bcxTBms9h1E793U',
+        title: 'Gold Particle Logo Reveal',
+        desc: 'An elegant logo reveal with flowing gold particles and glowing light trails.',
+        duration: '0:53',
+      },
+    ],
+  },
+  youtube: {
+    name: 'YouTube Shorts Playlist',
+    typeLabel: 'YouTube Short',
+    videos: [
+      {
+        id: '1xLH1X40e_9u1Dtfo5iNdcbU4Rgtu8Lz4',
+        title: 'Dr Soko — What Was Inside 28 Steroid Products?',
+        desc: 'A data reel breaking down lab results on labeled steroid products with animated charts.',
+        duration: '0:38',
+      },
+      {
+        id: '1rs82EhrHwy1Bqwn3bQE0SyJwwK2k9YTH',
+        title: 'Dr Soko — 600 mg of Testosterone a Week',
+        desc: 'A fitness data reel comparing muscle gains with and without training and testosterone.',
+        duration: '0:43',
+      },
+      {
+        id: '1JByvO4HciTEuu2BnNcNKFHdNrZAywY9f',
+        title: 'Dr Soko — Which Machine Burns the Most Fat?',
+        desc: 'Treadmill vs elliptical vs rower: a quick animated breakdown of calories burned.',
+        duration: '0:38',
+      },
+      {
+        id: '1rG9qwsuAeChVeLrGfpCrRPdC2iQxvXol',
+        title: 'Can a Whale Swallow You?',
+        desc: 'A playful stick-figure explainer on what would really happen inside a whale.',
+        duration: '0:52',
+      },
+      {
+        id: '1d4nWu9_lP5p7rotFG4UKtF-W9RZ2M-H7',
+        title: 'What Happens If You Get Struck by Lightning',
+        desc: 'A fast, animated science short on what lightning actually does to the human body.',
+        duration: '0:52',
+      },
+      {
+        id: '1CQco-d9M2xvhUcibUsFHh8YtF5Uya0GK',
+        title: 'What If You Stepped in Quicksand All Alone',
+        desc: 'A what-if survival short showing how quicksand works and how to get out.',
+        duration: '0:48',
+      },
+      {
+        id: '1vpclNuNWGjygjD4m4GDMJMjfil7YoNzE',
+        title: 'What If You Opened a Plane Door Mid Flight',
+        desc: 'An animated explainer on cabin pressure and why a plane door will not open at cruising altitude.',
+        duration: '0:51',
       },
     ],
   },

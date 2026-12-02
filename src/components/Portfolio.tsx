@@ -6,6 +6,8 @@ import productAdsImg from '../assets/portfolio/product-ads.png'
 import shortFilmsImg from '../assets/portfolio/short-films.jpeg'
 import ctaImg from '../assets/portfolio/cta.png'
 import cinematicMemoriesImg from '../assets/portfolio/cinematic-memories.png'
+import motionGraphicsImg from '../assets/portfolio/motion-graphics.jpg'
+import youtubeShortsImg from '../assets/portfolio/youtube-shorts.jpg'
 
 const PORTFOLIO_ITEMS: { category: PortfolioCategory; title: string; description: string; image: string }[] = [
   {
@@ -32,6 +34,18 @@ const PORTFOLIO_ITEMS: { category: PortfolioCategory; title: string; description
     description: 'Emotion-driven cinematic stories crafted with powerful visuals, memories, and storytelling.',
     image: cinematicMemoriesImg,
   },
+  {
+    category: 'motion',
+    title: 'Motion Graphics',
+    description: 'Clean UI animation, kinetic type and brand motion for apps, products and promos.',
+    image: motionGraphicsImg,
+  },
+  {
+    category: 'youtube',
+    title: 'YouTube Shorts',
+    description: 'Viral-ready shorts and data reels: what-if explainers, science facts and fitness stats.',
+    image: youtubeShortsImg,
+  },
 ]
 
 export function Portfolio({ onOpen }: { onOpen: (category: PortfolioCategory) => void }) {
@@ -44,7 +58,7 @@ export function Portfolio({ onOpen }: { onOpen: (category: PortfolioCategory) =>
         description="A selection of premium AI videos crafted for brands, creators and businesses."
       />
 
-      <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-8">
+      <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3 lg:gap-8">
         {PORTFOLIO_ITEMS.map((item, i) => (
           <Reveal key={item.title} delay={i * 120}>
             <button

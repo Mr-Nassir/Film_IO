@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { MouseEvent as ReactMouseEvent } from 'react'
 import { ArrowUpRight, Award, Clapperboard, X } from 'lucide-react'
+import { HeroBackground } from './components/HeroBackground'
 import { Portfolio } from './components/Portfolio'
 import { PortfolioModal } from './components/PortfolioModal'
 import { Solutions } from './components/Solutions'
@@ -12,8 +13,6 @@ import { Testimonials } from './components/Testimonials'
 import { ContactSection } from './components/ContactSection'
 import { SiteFooter } from './components/SiteFooter'
 import type { PortfolioCategory } from './data/portfolioPlaylists'
-
-const VIDEO_URL = '/hero-bg.mp4'
 
 const WHATSAPP_URL = 'https://wa.me/3392158887'
 const ORDER_WHATSAPP_URL = 'https://wa.me/+923392158887'
@@ -48,16 +47,7 @@ export default function App() {
       {/* ── Fixed cinematic background — a true document-level layer, never inside the
           scrolling container, so it can never be scrolled past or stop compositing ── */}
       <div className="fixed inset-0 -z-10">
-        {/* Mobile crops hard (a tall viewport shows only ~26% of this 16:9 source), so the
-            crop window is shifted right to frame both characters. Desktop is unchanged. */}
-        <video
-          className="h-full w-full object-cover object-[75%_50%] md:object-center"
-          src={VIDEO_URL}
-          autoPlay
-          muted
-          loop
-          playsInline
-        />
+        <HeroBackground />
         <div className="absolute inset-0 bg-black/50" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
       </div>
@@ -184,7 +174,7 @@ export default function App() {
               </div>
 
               {/* Heading */}
-              <h1 className="animate-fade-up-delay-1 font-podium text-[clamp(2.4rem,7.2vw,3.5rem)] uppercase leading-[0.95] tracking-tight text-white md:text-[clamp(2.8rem,8vw,7rem)] md:leading-[0.82]">
+              <h1 className="animate-fade-up-delay-1 font-podium text-[clamp(2.4rem,7.2vw,3.5rem)] uppercase leading-[1.12] tracking-normal text-white md:text-[clamp(2.8rem,8vw,7rem)] md:leading-[1.05]">
                 <span className="block">AI Videos.</span>
                 <span className="block">Stunning.</span>
                 <span className="block">Instant.</span>

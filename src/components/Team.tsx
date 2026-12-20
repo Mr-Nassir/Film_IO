@@ -1,6 +1,7 @@
 import { Users } from 'lucide-react'
 import { Reveal } from './Reveal'
 import { CARD_CLASS, GlassSection, SectionHeader } from './SectionShell'
+import mirNasirImg from '../assets/team/mir-nasir-hassan.jpg'
 
 type Member = {
   name: string
@@ -12,7 +13,7 @@ type Member = {
 }
 
 const TEAM: Member[] = [
-  { name: 'Mir Nasir Hassan', role: 'CEO & Co-Founder', order: 'lg:order-2' },
+  { name: 'Mir Nasir Hassan', role: 'CEO & Co-Founder', image: mirNasirImg, order: 'lg:order-2' },
   { name: 'Sarmad Khalid', role: 'Project Manager', order: 'lg:order-1' },
   { name: 'Tahreem Rehan', role: 'Production Manager', order: 'lg:order-3' },
 ]

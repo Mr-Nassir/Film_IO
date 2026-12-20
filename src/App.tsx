@@ -7,6 +7,7 @@ import { Solutions } from './components/Solutions'
 import { Services } from './components/Services'
 import { Process } from './components/Process'
 import { WhyChooseMe } from './components/WhyChooseMe'
+import { Team } from './components/Team'
 import { Testimonials } from './components/Testimonials'
 import { ContactSection } from './components/ContactSection'
 import { SiteFooter } from './components/SiteFooter'
@@ -22,6 +23,7 @@ const NAV_LINKS = [
   { label: 'Services', href: '#services' },
   { label: 'Portfolio', href: '#portfolio' },
   { label: 'Process', href: '#process' },
+  { label: 'Team', href: '#team' },
   { label: 'Testimonials', href: '#testimonials' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -73,7 +75,7 @@ export default function App() {
               FILM IO
             </a>
 
-            <nav className="hidden items-center gap-10 md:flex">
+            <nav className="hidden items-center gap-6 lg:flex xl:gap-10">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.label}
@@ -90,7 +92,7 @@ export default function App() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden items-center gap-2 border border-white/30 px-6 py-3 font-inter text-xs uppercase tracking-widest text-white transition hover:border-white/60 hover:bg-white/10 md:flex"
+              className="hidden items-center gap-2 border border-white/30 px-6 py-3 font-inter text-xs uppercase tracking-widest text-white transition hover:border-white/60 hover:bg-white/10 lg:flex"
             >
               Get Started
               <ArrowUpRight className="h-4 w-4" />
@@ -100,7 +102,7 @@ export default function App() {
               type="button"
               aria-label="Open menu"
               onClick={() => setMenuOpen(true)}
-              className="flex flex-col items-end space-y-1.5 md:hidden"
+              className="flex flex-col items-end space-y-1.5 lg:hidden"
             >
               <div className="h-0.5 w-6 bg-white" />
               <div className="h-0.5 w-6 bg-white" />
@@ -110,7 +112,7 @@ export default function App() {
 
           {/* ── Mobile menu overlay ── */}
           <div
-            className={`fixed inset-0 z-50 flex flex-col bg-black/95 backdrop-blur-sm transition-all duration-500 md:hidden ${
+            className={`fixed inset-0 z-50 flex flex-col bg-black/95 backdrop-blur-sm transition-all duration-500 lg:hidden ${
               menuOpen ? 'visible opacity-100' : 'invisible opacity-0'
             }`}
           >
@@ -249,6 +251,7 @@ export default function App() {
         <Services />
         <Process />
         <WhyChooseMe />
+        <Team />
         <Testimonials />
         <ContactSection whatsappUrl={ORDER_WHATSAPP_URL} fiverrUrl={FIVERR_URL} />
         <SiteFooter />

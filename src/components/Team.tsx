@@ -3,6 +3,7 @@ import { Reveal } from './Reveal'
 import { CARD_CLASS, GlassSection, SectionHeader } from './SectionShell'
 import mirNasirImg from '../assets/team/mir-nasir-hassan.jpg'
 import sarmadImg from '../assets/team/sarmad-khalid.jpg'
+import tahreemImg from '../assets/team/tahreem-rehan.jpg'
 
 type Member = {
   name: string
@@ -16,7 +17,7 @@ type Member = {
 const TEAM: Member[] = [
   { name: 'Mir Nasir Hassan', role: 'CEO & Co-Founder', image: mirNasirImg, order: 'lg:order-2' },
   { name: 'Sarmad Khalid', role: 'Project Manager', image: sarmadImg, order: 'lg:order-1' },
-  { name: 'Tahreem Rehan', role: 'Production Manager', order: 'lg:order-3' },
+  { name: 'Tahreem Rehan', role: 'Production Manager', image: tahreemImg, order: 'lg:order-3' },
 ]
 
 function initials(name: string) {
